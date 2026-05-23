@@ -29,6 +29,10 @@ body {
     aspect-ratio: 1 / 1;
 }
 
+.square:hover {
+    scale: 1.1;
+}
+
 .hovered {
     background-color: rgb(0, 214, 214);
 }
